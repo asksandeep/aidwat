@@ -1,0 +1,670 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Page title -->
+    <title>aidwat</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+    <!-- Google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- Font awesome Style -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" >
+    <link rel="stylesheet" href="css/icon-style.css">
+
+    <link rel="stylesheet" type="text/css" href="slick/slick.css?v2022">
+    <link rel="stylesheet" type="text/css" href="slick/slick-theme.css?v2022">
+    <!-- Main Styles -->
+    <link rel="stylesheet" href="css/main.css">   
+    <!-- Responsive  Styles -->
+    <link rel="stylesheet" href="css/theme-responsive.css">    
+</head>
+  <body>
+    <!--  header  -->
+      <header class="header align-items-center">
+      <nav id="navbar_top" class="navbar navbar-expand-lg">        
+       <div class="container-fluid">
+         <a class="navbar-brand" href="#"><img src="img/logo.png" alt=""></a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#main_nav"  aria-expanded="false" aria-label="Toggle navigation">
+              <span class="navbar-toggler-icon"></span>
+          </button>       
+        <div class="collapse navbar-collapse " id="main_nav">
+        <form class="d-flex menusearch" role="search">
+          <input class="form-control" type="search" placeholder="Search" aria-label="Search">
+          <button class="btn searchIcon" type="submit"><i class="icon-search-icon"></i></button>
+        </form>
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item pt-10"><a class="nav-link hover" href="#"> Explore </a></li>
+          <li class="nav-item pt-10"><a class="nav-link hover" href="#"> Articles</a></li>
+          
+          <li class="nav-item dropdown  d-none d-md-none d-lg-block">
+            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown"> 
+              <i class="icon-user avatar"></i>
+            </a>
+              <ul class="dropdown-menu dropdown-menu-right dropdown-menu-end shadow-sm">
+                <li><a class="dropdown-item" href="#"> Signup</a></li>
+                <li><a class="dropdown-item" href="#"> Login</a></li>
+              </ul>
+          </li>        
+        </ul>
+        </div> <!-- navbar-collapse.// -->
+       </div> <!-- container-fluid.// -->     
+       <div class="top-profle d-xs-block d-sm-block d-md-block d-lg-none ">
+        <ul>
+          <li class="nav-item dropdown ">
+            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown"> 
+              <i class="icon-user avatar"></i>
+            </a>
+              <ul class="dropdown-menu dropdown-menu-right dropdown-menu-end shadow-sm">
+                <li><a class="dropdown-item" href="#"> Signup</a></li>
+                <li><a class="dropdown-item" href="#"> Login</a></li>
+              </ul>
+          </li>
+        </ul>
+      </div>
+      </nav>
+      
+      </header>
+      <!--  header END -->
+      <section class="blog-details">
+        <div class="container">
+          <div class="row justify-content-center">
+            <div class="col-lg-9">
+              <h1 class="page-header">Artificial intelligence and the future of technology: challenges &amp; opportunities</h1>
+              <h2 class="sub-header">A step-by-step guide to cloning an architecture structure</h2>
+              <div class="author-detail">
+                <div class="author-avtar" style="background-image: url(img/team-15.png);"></div>
+                <div class="author-text">
+                  <h4 class="author-name">Ahmed Arafah</h4>
+                  <ul class="author-post-details">
+                    <li>20 Nov</li>
+                    <li><i class="icon-time"></i> 9 mins read</li>
+                  </ul>
+                </div>
+                <div class="clearfix"></div>
+              </div>
+
+              <div class="post-action mb-30">
+                <div class="row">
+                  <div class="col">
+                    <ul>
+                      <li><i class="far fa-heart js-heart heart font-size-21px"></i> <a href="#" data-toggle="tooltip" data-placement="top" title="25 Like" data-bs-toggle="modal" data-bs-target="#likeModal"><span>25</span></a></li>
+                      <li><a data-toggle="tooltip" data-placement="top" title="52 Comment"  onclick="openNav()" style="cursor: pointer;"><img src="img/comment-icon.svg" alt=""> <span>52</span></a></li>
+                    </ul>
+                  </div>
+                  <div class="col text-end">
+                    <ul>
+                      <li>
+                        <div class="dropdown" data-toggle="tooltip" data-placement="top" title="Save">
+                          <a class="dropdown-toggle" type="button" data-bs-toggle="dropdown"  aria-expanded="false"><img src="img/upload.svg" alt="" class="uplaod"></a>
+                          <ul class="dropdown-menu dropdown-menu-save dropdown-menu-end shadow-sm">
+                            <span class="dropdown-menu-arrow"></span>
+                            <li class="p-2 relative">
+                              <div class="checkbox">
+                                  <label class="font-size-14px">
+                                  <input type="checkbox" value="" name="1" checked="checked">
+                                  <span class="cr"><i class="cr-icon fa fa-check"></i></span>  Reading list</label>
+                              </div>
+                              <span class="lock"><i class="fa-solid fa-lock"></i></span>
+                            </li>
+                            <li class="p-2 relative">
+                              <div class="checkbox">
+                                  <label class="font-size-14px">
+                                  <input type="checkbox" value="" name="1">
+                                  <span class="cr"><i class="cr-icon fa fa-check"></i></span>  Reading list</label>
+                              </div>
+                              <span class="lock"><i class="fa-solid fa-lock"></i></span>
+                            </li>
+                            <li class="p-2 relative">
+                              <div class="checkbox">
+                                  <label class="font-size-14px">
+                                  <input type="checkbox" value="" name="1">
+                                  <span class="cr"><i class="cr-icon fa fa-check"></i></span>  Reading list</label>
+                              </div>
+                              <span class="lock"><i class="fa-solid fa-lock"></i></span>
+                            </li>
+                            <hr>
+                            <div class="p-2 font-size-14px"><a href="#" class="text-decoration-underline">Create new list</a></div>
+                          </ul>
+                        </div>
+                      </li>                      
+                      <li><a href="#" data-toggle="tooltip" data-placement="top" title="Listen"><img src="img/play-button-round-icon.svg" alt=""></a></li>
+                       <li>
+                        <div class="dropdown" data-toggle="tooltip" data-placement="top" title="Share">
+                          <a class="dropdown-toggle" type="button" data-bs-toggle="dropdown"  aria-expanded="false">
+                              <img src="img/add-bookmark-icon.svg" alt="" class="bookmark">
+                          </a>
+                          <ul class="dropdown-menu dropdown-menu-share dropdown-menu-end shadow-sm">
+                            <li><a class="dropdown-item" href="#"> <i class="fa-solid fa-link"></i>Copy link</a></li>
+                            <hr>
+                            <li><a class="dropdown-item" href="#"> <i class="fa-brands fa-twitter"></i>Share on Twitter</a></li>
+                            <li><a class="dropdown-item" href="#"> <i class="fa-brands fa-facebook"></i>Share on Facebook</a></li>
+                            <li><a class="dropdown-item" href="#"> <i class="fa-brands fa-linkedin"></i>Share on LinkedIn</a></li>
+                          </ul>
+                        </div>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>       
+
+              
+              <img src="img/blog-img.jpg" alt="" class="img-fluid  pb-30">
+              <p>Our world is currently experiencing rapid and continuous transformations in the field of technology, with one of
+              the most prominent developments being the concept of Artificial Intelligence (AI). AI is not just a technical term;
+              it represents a revolutionary shift in how we think and interact with the world. One of the most significant areas
+              impacted by artificial intelligence is education and training, which holds great promise for the future. </p>
+              <p><strong class="font-size-17px">Enhancing Customization and Efficiency:</strong><br>
+              One of the key advantages offered by artificial intelligence in education is individual customization of learning
+              processes. Smart systems can use data analysis to precisely understand the needs and capabilities of
+              students, delivering educational and training content that perfectly matches each individual's level. This means
+              that students won't rely solely on generic curricula but will have access to educational materials tailored to their
+              unique needs. </p>
+              <p><strong class="font-size-17px">Improving the Learning Experience: </strong><br>
+              Through the use of artificial intelligence techniques, the learning experience can be significantly enhanced.
+              Smart systems can provide interactive and engaging educational activities that make the learning process
+              enjoyable and stimulating. For instance, educational games that leverage artificial intelligence can motivate
+              participants and boost their interaction with educational materials. </p>
+              <p><strong class="font-size-17px">Enhancing Teacher-Student Communication: </strong><br>
+              Artificial intelligence technologies also contribute to improving communication and interaction between
+              teachers and students. Through smart systems, teachers can monitor students' progress accurately and
+              effectively track their performance. This enables teachers to provide assistance and guidance at the right time,
+              helping students maximize their learning outcomes. </p>
+              <p><strong class="font-size-17px">Challenges and Responsibilities: </strong><br>
+              Despite the significant benefits offered by artificial intelligence in education and training, there are challenges
+              that need to be addressed. Among these challenges are issues related to data security and privacy in handling
+              educational data. Ensuring the secure and responsible storage of data and providing necessary protection for
+              students' information is essential. </p>
+
+                <ul class="categorytag pt-50">
+                  <li class="me-2"> <a href="#">Data Science</a> </li>
+                  <li class="me-2"> <a href="#">Python</a> </li>
+                  <li class="me-2"> <a href="#">Artifical Intelligence</a> </li>
+                </ul>
+                <div class="space40"></div>
+                <div class="post-action mb-30 bordernone">
+                <div class="row">
+                  <div class="col">
+                    <ul>
+                      <li><i class="far fa-heart js-heart heart font-size-21px"></i> <a href="#" data-toggle="tooltip" data-placement="top" title="25 Like" data-bs-toggle="modal" data-bs-target="#likeModal"><span>25</span></a></li>
+                      <li><a data-toggle="tooltip" data-placement="top" title="52 Comment"  onclick="openNav()" style="cursor: pointer;"><img src="img/comment-icon.svg" alt=""> <span>52</span></a></li>
+                    </ul>
+                  </div>
+                  <div class="col text-end">
+                    <ul>
+                      <li>
+                        <div class="dropdown" data-toggle="tooltip" data-placement="top" title="Save">
+                          <a class="dropdown-toggle" type="button" data-bs-toggle="dropdown"  aria-expanded="false"><img src="img/upload.svg" alt="" class="uplaod"></a>
+                          <ul class="dropdown-menu dropdown-menu-save dropdown-menu-end shadow-sm">
+                            <span class="dropdown-menu-arrow"></span>
+                            <li class="p-2 relative">
+                              <div class="checkbox">
+                                  <label class="font-size-14px">
+                                  <input type="checkbox" value="" name="1" checked="checked">
+                                  <span class="cr"><i class="cr-icon fa fa-check"></i></span>  Reading list</label>
+                              </div>
+                              <span class="lock"><i class="fa-solid fa-lock"></i></span>
+                            </li>
+                            <li class="p-2 relative">
+                              <div class="checkbox">
+                                  <label class="font-size-14px">
+                                  <input type="checkbox" value="" name="1">
+                                  <span class="cr"><i class="cr-icon fa fa-check"></i></span>  Reading list</label>
+                              </div>
+                              <span class="lock"><i class="fa-solid fa-lock"></i></span>
+                            </li>
+                            <li class="p-2 relative">
+                              <div class="checkbox">
+                                  <label class="font-size-14px">
+                                  <input type="checkbox" value="" name="1">
+                                  <span class="cr"><i class="cr-icon fa fa-check"></i></span>  Reading list</label>
+                              </div>
+                              <span class="lock"><i class="fa-solid fa-lock"></i></span>
+                            </li>
+                            <hr>
+                            <div class="p-2 font-size-14px"><a href="#" class="text-decoration-underline">Create new list</a></div>
+                          </ul>
+                        </div>
+                      </li>                      
+                      <li><a href="#" data-toggle="tooltip" data-placement="top" title="Listen"><img src="img/play-button-round-icon.svg" alt=""></a></li>
+                       <li>
+                        <div class="dropdown" data-toggle="tooltip" data-placement="top" title="Share">
+                          <a class="dropdown-toggle" type="button" data-bs-toggle="dropdown"  aria-expanded="false">
+                              <img src="img/add-bookmark-icon.svg" alt="" class="bookmark">
+                          </a>
+                          <ul class="dropdown-menu dropdown-menu-share dropdown-menu-end shadow-sm">
+                            <li><a class="dropdown-item" href="#"> <i class="fa-solid fa-link"></i>Copy link</a></li>
+                            <hr>
+                            <li><a class="dropdown-item" href="#"> <i class="fa-brands fa-twitter"></i>Share on Twitter</a></li>
+                            <li><a class="dropdown-item" href="#"> <i class="fa-brands fa-facebook"></i>Share on Facebook</a></li>
+                            <li><a class="dropdown-item" href="#"> <i class="fa-brands fa-linkedin"></i>Share on LinkedIn</a></li>
+                          </ul>
+                        </div>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      
+      <footer class="footer">
+        <div class="container">
+          <div class="row align-items-center">
+            <div class="col-lg-3 col-md-3 col-sm-12">
+              <img src="img/footer-logo.png" alt="" class="ftr-logo img-fluid mb-20">
+            </div>
+            <div class="col-lg-7 col-md-7 col-sm-12">
+              <ul class="ftr-menu">
+                <li> <a href="#" class="hover2">Explore</a> </li>
+                <li> <a href="#" class="hover2">About</a> </li>
+                <li> <a href="#" class="hover2">Advertising</a> </li>
+                <li> <a href="#" class="hover2">Blog</a> </li>
+                <li> <a href="#" class="hover2">Support</a> </li>
+              </ul>
+            </div>
+            <div class="col-lg-2 col-md-2 col-sm-12">
+              <ul class="social">
+                <li> <a href="#"><i class="fa-brands fa-instagram"></i></a> </li>
+                <li> <a href="#"><i class="fa-brands fa-twitter"></i></a> </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </footer>
+
+      <!--Login Modal -->
+      <div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+          <div class="modal-content shadow-sm">
+            <div class="modal-header bordernone">
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body text-center">
+              <div class="loginpopup">
+                <h1>Create an account to save this story.</h1>
+                <p>Save stories to your personalized lists and <br>access them anytime, anywhere.</p>
+                <div class="row justify-content-center pt-30 pb-30">
+                  <div class="col-sm-5">
+                    <a href="#" class="btn loginpopupBtn w-100 mb-3"> <img src="img/google.svg" alt=""> Sign up with Google</a>
+                    <a href="#" class="btn loginpopupBtn w-100 mb-3"> <img src="img/facebook.svg" alt=""> Sign up with Facebook</a>
+                    <a href="#" class="btn loginpopupBtn w-100"> <img src="img/email.svg" alt=""> Sign up with email</a>
+                  </div>
+                </div>
+                <p class="font-size-16px">Already have an account? <a href="#" class="font-weight-500 text-decoration-underline"> Sign in</a></p>
+                <p class="font-size-13px pt-30">Click “Sign up” to agree to aidwat’s <a href="#" class="text-decoration-underline"> Terms of Service </a><br> and acknowledge that aidwat’s <a href="#" class="text-decoration-underline">Privacy Policy</a> applies to you.</p>
+              </div>
+            </div>            
+          </div>
+        </div>
+      </div>
+
+      <!--Likes Modal -->
+      <div class="modal fade" id="likeModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-fullscreen">
+          <div class="modal-content likesModalBg">
+            <div class="modal-header bordernone">
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <div class="container">
+                <div class="row justify-content-center">
+                  <div class="col-sm-6">
+                    <div class="likesModal">
+                      <h1 class="text-center">890 likes from 55 people for "Joining the World’s Ultimate Food Fight"</h1>
+                      <ul class="likesList">
+                        <li>
+                          <div class="likesRow">
+                            <div class="avatar" style="background-image: url(img/team-15.png);"> <div class="likeIcon"><i class="fa-solid fa-heart"></i></div> </div>
+                            <div class="likesText">
+                              <h4>Elliott Wislar</h4>
+                              <p>Comedy and Dystopian Fiction Writer | Working On a Web-Novel and Attitude</p>
+                            </div>
+                            <a href="#" class="btn followBtn">Follow</a>
+                            <div class="clearfix"></div>
+                          </div>
+                        </li>
+                        <li>
+                          <div class="likesRow">
+                            <div class="avatar" style="background-image: url(img/team-15.png);"> <div class="likeIcon"><i class="fa-solid fa-heart"></i></div> </div>
+                            <div class="likesText">
+                              <h4>Sandip Waghmare</h4>
+                              <p>person || @thatshirleylee</p>
+                            </div>
+                            <a href="#" class="btn followBtn">Follow</a>
+                            <div class="clearfix"></div>
+                          </div>
+                        </li>
+                        <li>
+                          <div class="likesRow">
+                            <div class="avatar" style="background-image: url(img/team-15.png);"> <div class="likeIcon"><i class="fa-solid fa-heart"></i></div> </div>
+                            <div class="likesText">
+                              <h4>Max White</h4>
+                              <p>Everything you can imagine is real.</p>
+                            </div>
+                            <a href="#" class="btn followBtn">Follow</a>
+                            <div class="clearfix"></div>
+                          </div>
+                        </li>
+                        <li>
+                          <div class="likesRow">
+                            <div class="avatar" style="background-image: url(img/team-15.png);"> <div class="likeIcon"><i class="fa-solid fa-heart"></i></div> </div>
+                            <div class="likesText">
+                              <h4>Uttam Wagh.</h4>
+                              <p>"Writer" by passion and "Engineer" by profession</p>
+                            </div>
+                            <a href="#" class="btn followBtn">Follow</a>
+                            <div class="clearfix"></div>
+                          </div>
+                        </li>
+                        <li>
+                          <div class="likesRow">
+                            <div class="avatar" style="background-image: url(img/team-15.png);"> <div class="likeIcon"><i class="fa-solid fa-heart"></i></div> </div>
+                            <div class="likesText">
+                              <h4>Nick Struutinsky</h4>
+                              <p>Comedy and Dystopian Fiction Writer | Working On a Web-Novel and Attitude</p>
+                            </div>
+                            <a href="#" class="btn followBtn">Follow</a>
+                            <div class="clearfix"></div>
+                          </div>
+                        </li>
+                        <li>
+                          <div class="likesRow">
+                            <div class="avatar" style="background-image: url(img/team-15.png);"> <div class="likeIcon"><i class="fa-solid fa-heart"></i></div> </div>
+                            <div class="likesText">
+                              <h4>apkhihe</h4>
+                              <p>APKHIHE is a great site for lovers of free android games and apps. With the variety and safety assurance of the offered applications.</p>
+                            </div>
+                            <a href="#" class="btn followBtn">Follow</a>
+                            <div class="clearfix"></div>
+                          </div>
+                        </li>
+                        <li>
+                          <div class="likesRow">
+                            <div class="avatar" style="background-image: url(img/team-15.png);"> <div class="likeIcon"><i class="fa-solid fa-heart"></i></div> </div>
+                            <div class="likesText">
+                              <h4>Elliott Wislar</h4>
+                              <p>Comedy and Dystopian Fiction Writer | Working On a Web-Novel and Attitude</p>
+                            </div>
+                            <a href="#" class="btn followBtn">Follow</a>
+                            <div class="clearfix"></div>
+                          </div>
+                        </li>
+                        <li>
+                          <div class="likesRow">
+                            <div class="avatar" style="background-image: url(img/team-15.png);"> <div class="likeIcon"><i class="fa-solid fa-heart"></i></div> </div>
+                            <div class="likesText">
+                              <h4>Sandip Waghmare</h4>
+                              <p>person || @thatshirleylee</p>
+                            </div>
+                            <a href="#" class="btn followBtn">Follow</a>
+                            <div class="clearfix"></div>
+                          </div>
+                        </li>
+                        <li>
+                          <div class="likesRow">
+                            <div class="avatar" style="background-image: url(img/team-15.png);"> <div class="likeIcon"><i class="fa-solid fa-heart"></i></div> </div>
+                            <div class="likesText">
+                              <h4>Max White</h4>
+                              <p>Everything you can imagine is real.</p>
+                            </div>
+                            <a href="#" class="btn followBtn">Follow</a>
+                            <div class="clearfix"></div>
+                          </div>
+                        </li>
+                        <li>
+                          <div class="likesRow">
+                            <div class="avatar" style="background-image: url(img/team-15.png);"> <div class="likeIcon"><i class="fa-solid fa-heart"></i></div> </div>
+                            <div class="likesText">
+                              <h4>Uttam Wagh.</h4>
+                              <p>"Writer" by passion and "Engineer" by profession</p>
+                            </div>
+                            <a href="#" class="btn followBtn">Follow</a>
+                            <div class="clearfix"></div>
+                          </div>
+                        </li>
+                        <li>
+                          <div class="likesRow">
+                            <div class="avatar" style="background-image: url(img/team-15.png);"> <div class="likeIcon"><i class="fa-solid fa-heart"></i></div> </div>
+                            <div class="likesText">
+                              <h4>Nick Struutinsky</h4>
+                              <p>Comedy and Dystopian Fiction Writer | Working On a Web-Novel and Attitude</p>
+                            </div>
+                            <a href="#" class="btn followBtn">Follow</a>
+                            <div class="clearfix"></div>
+                          </div>
+                        </li>
+                        <li>
+                          <div class="likesRow">
+                            <div class="avatar" style="background-image: url(img/team-15.png);"> <div class="likeIcon"><i class="fa-solid fa-heart"></i></div> </div>
+                            <div class="likesText">
+                              <h4>apkhihe</h4>
+                              <p>APKHIHE is a great site for lovers of free android games and apps. With the variety and safety assurance of the offered applications.</p>
+                            </div>
+                            <a href="#" class="btn followBtn">Follow</a>
+                            <div class="clearfix"></div>
+                          </div>
+                        </li>
+                      </ul>
+
+                      <div class="text-center pt-4 mb-50">
+                        <a href="#" class="btn showMoreBtn">Show more likes</a>
+                      </div>
+
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>            
+          </div>
+        </div>
+      </div>
+
+      <div id="commentNav" class="sidenav">
+        <div class="rightpanel">
+        <div class="row pb-40">
+          <div class="col">
+            <h1> Response (36)</h1>
+          </div>  
+          <div class="col text-end">
+            <a href="javascript:void(0)" class="closebtn" onclick="closeNav()"><img src="img/x.svg" alt=""></a>
+          </div>   
+        </div>
+        
+        <div class="responde-area">
+          <div class="user-avatar">
+            <div class="avatar-img shadow-sm" style="background-image: url(img/team-15.png);"></div>
+            <div class="user-text">wagsandeep</div>
+            <div class="clearfix"></div>
+          </div>
+          <textarea class="form-control h-auto" rows="5" placeholder="What's your thought?"></textarea>
+          <div class="text-end">
+            <a href="#" class="btn cancelBtn">Cancel</a> <a href="#" class="btn btngreen">Respond</a>
+          </div>
+        </div>
+        <div class="checkbox pt-10">
+            <label class="font-size-12px">
+            <input type="checkbox" value="" name="1" checked="checked">
+            <span class="cr"><i class="cr-icon fa fa-check"></i></span>  Also publish to my profile</label>                        
+        </div>
+
+        <div class="review-area">
+          <div class="review-item">
+            <div class="btn-group moreBtn">
+              <button type="button" class="btn " data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="fa-solid fa-ellipsis"></i>
+              </button>
+              <ul class="dropdown-menu  dropdown-menu-lg-end shadow-sm">
+                <li><button class="dropdown-item" type="button">Report this response</button></li>
+              </ul>
+            </div>
+            <div class="review-avtar" style="background-image: url(img/team-13.png);"></div>
+            <div class="review-content">
+              <h4>Archer-Ventures</h4>
+              <span>4 days ago</span>
+            </div>
+            <div class="clearfix mb-15"></div>
+            <p class="font-size-14px">I never knew Earth could be so beautiful!
+How do the Spiders make those Silk Sheets!?
+Absolutely incredible, I'm going to read it again !!!</p>
+            <div class="actionicon">
+              <div class="row">
+                <div class="col-6">
+                  <ul>
+                    <li><a href="#"><img src="img/heart-thin-icon.svg" alt=""> 25</a></li>                    
+                  </ul>
+                </div>
+                <div class="col-6 text-end">
+                  <a href="#" class="text-decoration-underline font-size-13px">Reply</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <hr>
+          <div class="review-item">
+            <div class="btn-group moreBtn">
+              <button type="button" class="btn " data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="fa-solid fa-ellipsis"></i>
+              </button>
+              <ul class="dropdown-menu  dropdown-menu-lg-end shadow-sm">
+                <li><button class="dropdown-item" type="button">Report this response</button></li>
+              </ul>
+            </div>
+            <div class="review-avtar" style="background-image: url(img/team-13.png);"></div>
+            <div class="review-content">
+              <h4>Archer-Ventures</h4>
+              <span>4 days ago</span>
+            </div>
+            <div class="clearfix mb-15"></div>
+            <p class="font-size-14px">I never knew Earth could be so beautiful!
+How do the Spiders make those Silk Sheets!?
+Absolutely incredible, I'm going to read it again !!!</p>
+            <div class="actionicon">
+              <div class="row">
+                <div class="col-6">
+                  <ul>
+                    <li><a href="#"><img src="img/heart-thin-icon.svg" alt=""> 25</a></li>                    
+                  </ul>
+                </div>
+                <div class="col-6 text-end">
+                  <a href="#" class="text-decoration-underline font-size-13px">Reply</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <hr>
+          <div class="review-item">
+            <div class="btn-group moreBtn">
+              <button type="button" class="btn " data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="fa-solid fa-ellipsis"></i>
+              </button>
+              <ul class="dropdown-menu  dropdown-menu-lg-end shadow-sm">
+                <li><button class="dropdown-item" type="button">Report this response</button></li>
+              </ul>
+            </div>
+            <div class="review-avtar" style="background-image: url(img/team-13.png);"></div>
+            <div class="review-content">
+              <h4>Archer-Ventures</h4>
+              <span>4 days ago</span>
+            </div>
+            <div class="clearfix mb-15"></div>
+            <p class="font-size-14px">I never knew Earth could be so beautiful!
+How do the Spiders make those Silk Sheets!?
+Absolutely incredible, I'm going to read it again !!!</p>
+            <div class="actionicon">
+              <div class="row">
+                <div class="col-6">
+                  <ul>
+                    <li><a href="#"><img src="img/heart-thin-icon.svg" alt=""> 25</a></li>                    
+                  </ul>
+                </div>
+                <div class="col-6 text-end">
+                  <a href="#" class="text-decoration-underline font-size-13px">Reply</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <hr>
+          <div class="review-item">
+            <div class="btn-group moreBtn">
+              <button type="button" class="btn " data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="fa-solid fa-ellipsis"></i>
+              </button>
+              <ul class="dropdown-menu  dropdown-menu-lg-end shadow-sm">
+                <li><button class="dropdown-item" type="button">Report this response</button></li>
+              </ul>
+            </div>
+            <div class="review-avtar" style="background-image: url(img/team-13.png);"></div>
+            <div class="review-content">
+              <h4>Archer-Ventures</h4>
+              <span>4 days ago</span>
+            </div>
+            <div class="clearfix mb-15"></div>
+            <p class="font-size-14px">I never knew Earth could be so beautiful!
+How do the Spiders make those Silk Sheets!?
+Absolutely incredible, I'm going to read it again !!!</p>
+            <div class="actionicon">
+              <div class="row">
+                <div class="col-6">
+                  <ul>
+                    <li><a href="#"><img src="img/heart-thin-icon.svg" alt=""> 25</a></li>                    
+                  </ul>
+                </div>
+                <div class="col-6 text-end">
+                  <a href="#" class="text-decoration-underline font-size-13px">Reply</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <hr>
+          <div class="review-item">
+            <div class="btn-group moreBtn">
+              <button type="button" class="btn " data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="fa-solid fa-ellipsis"></i>
+              </button>
+              <ul class="dropdown-menu  dropdown-menu-lg-end shadow-sm">
+                <li><button class="dropdown-item" type="button">Report this response</button></li>
+              </ul>
+            </div>
+            <div class="review-avtar" style="background-image: url(img/team-13.png);"></div>
+            <div class="review-content">
+              <h4>Archer-Ventures</h4>
+              <span>4 days ago</span>
+            </div>
+            <div class="clearfix mb-15"></div>
+            <p class="font-size-14px">I never knew Earth could be so beautiful!
+How do the Spiders make those Silk Sheets!?
+Absolutely incredible, I'm going to read it again !!!</p>
+            <div class="actionicon">
+              <div class="row">
+                <div class="col-6">
+                  <ul>
+                    <li><a href="#"><img src="img/heart-thin-icon.svg" alt=""> 25</a></li>                    
+                  </ul>
+                </div>
+                <div class="col-6 text-end">
+                  <a href="#" class="text-decoration-underline font-size-13px">Reply</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+      
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
+    <script src="js/jquery-1.11.0.min.js"></script>
+    <!-- Slick js-->
+    <script src="slick/slick.js?v2022" type="text/javascript" charset="utf-8"></script>
+    <!-- main-->
+    <script src="js/main.js"></script>
+  </body>
+</html>
